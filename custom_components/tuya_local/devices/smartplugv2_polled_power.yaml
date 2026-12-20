@@ -3,6 +3,8 @@ products:
   - id: u8x8hhpomtchfyag
     manufacturer: Prosto
     model: WFU-T12PM
+  - id: yyoa0tjmbqi4gj8t
+    model: SmartPlug
 entities:
   - entity: switch
     class: outlet
